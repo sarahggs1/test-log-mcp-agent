@@ -1,0 +1,4 @@
+mcp==2.3.0
+anthropic==2.13.0
+numpy==2.5.5
+pytest==9.2.0

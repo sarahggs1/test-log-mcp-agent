@@ -1,0 +1,10 @@
+[project]
+name = "test-log-mcp-agent"
+version = "0.1.0"
+description = "MCP server over test-campaign logs and a Claude agent that triages failures, with automatic validation"
+requires-python = ">=3.10"
+dependencies = ["mcp", "anthropic", "numpy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
